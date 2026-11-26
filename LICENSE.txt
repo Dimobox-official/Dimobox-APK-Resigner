@@ -1,0 +1,25 @@
+Dimobox APK Resigner — автор Dimobox / author Dimobox
+
+Telegram: https://t.me/dimobox_official
+YouTube: https://youtube.com/@dimabox_tests
+Boosty: https://boosty.to/dimobox
+
+=== РУССКИЙ ===
+
+1. Программа бесплатная, исходный код закрыт. Распространять её разрешается только без изменений, с указанием автора и ссылок выше. Изменять, декомпилировать для повторного использования кода и продавать программу запрещено.
+
+2. Вы сами отвечаете за то, какие APK переподписываете и устанавливаете, и за соблюдение прав на них. Используйте программу только с приложениями, на которые у вас есть права (например, со своими или архивными копиями купленных приложений). Программа не предназначена для обхода лицензий и защиты приложений.
+
+3. Названия программ, игр и платформ упоминаются только для описания совместимости. Все товарные знаки принадлежат их владельцам.
+
+4. Программа предоставляется «как есть», без каких-либо гарантий, и находится в стадии бета-тестирования. Автор не отвечает за любой ущерб, потерю данных или претензии третьих лиц, возникшие из-за её использования.
+
+=== ENGLISH ===
+
+1. The program is free and closed source. You may redistribute it only unmodified, with the author and the links above. Modifying it, decompiling it to reuse its code, and selling it are not allowed.
+
+2. You are responsible for the APKs you re-sign and install and for respecting their rights. Use the program only with apps you have the rights to (for example, your own apps or archived copies of apps you bought). The program is not meant for bypassing app licenses or protection.
+
+3. Names of programs, games and platforms are used only to describe compatibility. All trademarks belong to their owners.
+
+4. The program is provided "as is", without warranty of any kind, and is in beta. The author is not liable for any damage, data loss or third-party claims arising from its use.
