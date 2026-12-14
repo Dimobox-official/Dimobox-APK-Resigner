@@ -8,7 +8,7 @@ Android-приложение от **Dimobox**: помогает поставит
 
 > 🧪 Сейчас это **бета-версия**: возможны ошибки. Пишите о них в [Telegram](https://t.me/dimobox_official).
 >
-> Программа бесплатная, исходный код закрыт. На GitHub выкладываются только готовые APK.
+> Исходный код опубликован 14 декабря 2026 года. Готовые сборки находятся во вкладке Releases.
 
 ## Возможности
 
@@ -39,8 +39,16 @@ Android-приложение от **Dimobox**: помогает поставит
 
 ## English
 
-Android app by **Dimobox** that helps install old APKs on new Android: it re-signs the APK with its own key (v1 + v2 + v3), raises `targetSdkVersion`, removes `maxSdkVersion`, fixes text relocations in old 32-bit `.so` files, copies `armeabi` libraries to `armeabi-v7a` when needed, and installs the result through the system installer. **Beta.** On 64-bit-only phones it experimentally copies 32-bit libraries to `arm64-v8a` so the APK installs, but apps that load them will crash on launch. Free, closed source; only APKs are published here. Download from [Releases](../../releases). Android 8.0+.
+Android app by **Dimobox** that helps install old APKs on new Android: it re-signs the APK with its own key (v1 + v2 + v3), raises `targetSdkVersion`, removes `maxSdkVersion`, fixes text relocations in old 32-bit `.so` files, copies `armeabi` libraries to `armeabi-v7a` when needed, and installs the result through the system installer. **Beta.** On 64-bit-only phones it experimentally copies 32-bit libraries to `arm64-v8a` so the APK installs, but apps that load them will crash on launch. Source code published on December 14, 2026. Prebuilt packages are available under Releases. Download from [Releases](../../releases). Android 8.0+.
 
 ---
 
 Автор / author: **Dimobox** · [Telegram](https://t.me/dimobox_official) · [YouTube](https://youtube.com/@dimabox_tests) · [Boosty](https://boosty.to/dimobox)
+
+## Сборка из исходников / Build from source
+
+Нужны JDK 17 и Android SDK 34. Укажите путь к SDK через ANDROID_HOME или локальный local.properties, затем запустите:
+
+    .\gradlew.bat :app:assembleDebug :app:testDebugUnitTest
+
+APK появится в app/build/outputs/apk/debug/. [Авторство / Attribution](CONTRIBUTING.md).

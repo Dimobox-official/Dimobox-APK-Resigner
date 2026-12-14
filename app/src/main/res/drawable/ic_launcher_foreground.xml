@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Андроид-маскот из 4 цветных кругов (ромб) — не Windows -->
+
+    <!-- антенны -->
+    <path android:strokeColor="#7FD04F" android:strokeWidth="3.2"
+        android:strokeLineCap="round" android:pathData="M49,40 L45,31" />
+    <path android:strokeColor="#7FD04F" android:strokeWidth="3.2"
+        android:strokeLineCap="round" android:pathData="M59,40 L63,31" />
+
+    <!-- круги: верх(зел), лево(крас), право(син), низ(жёлт) -->
+    <path android:fillColor="#3DA435" android:pathData="M54,38 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path android:fillColor="#E8491D" android:pathData="M39,54 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path android:fillColor="#2A7FE8" android:pathData="M69,54 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path android:fillColor="#F2B705" android:pathData="M54,70 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+
+    <!-- лапки -->
+    <path android:fillColor="#7FD04F" android:pathData="M50,80 h3 v8 h-3 z" />
+    <path android:fillColor="#7FD04F" android:pathData="M55,80 h3 v8 h-3 z" />
+
+    <!-- значок ключа (фиолетовый) -->
+    <path android:fillColor="#7B3FE4" android:pathData="M69,54 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.8" android:fillColor="#00000000"
+        android:pathData="M66,51 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round"
+        android:pathData="M67.5,52.5 L72,57" />
+</vector>

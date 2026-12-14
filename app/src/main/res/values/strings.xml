@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Dimobox APK Resigner</string>
+    <string name="pick_apk">Выбрать APK</string>
+    <string name="resign_install">Переподписать и установить</string>
+    <string name="no_file">Файл не выбран</string>
+    <string name="log_hint">Здесь будет лог…</string>
+    <string name="open_with_label">Установить через Dimobox</string>
+
+    <string name="dev_title">Разработчик: Dimobox</string>
+    <string name="dev_telegram">Telegram</string>
+    <string name="dev_youtube">YouTube</string>
+    <string name="dev_boosty">Boosty</string>
+    <string name="url_telegram">https://t.me/dimobox_official</string>
+    <string name="url_youtube">https://youtube.com/@dimabox_tests?si=qFJVfnBIPtbHkB8l</string>
+    <string name="url_boosty">https://boosty.to/dimobox</string>
+</resources>
